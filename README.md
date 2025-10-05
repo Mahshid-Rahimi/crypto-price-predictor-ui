@@ -3,7 +3,8 @@
 A simple one-page landing built with **HTML & CSS**.
 
 ## Preview
-(Add a screenshot to `assets/` and link it here)
+![Preview](assets/screenshot.jpg)
+
 
 ## Run
 Just open `index.html` in your browser.

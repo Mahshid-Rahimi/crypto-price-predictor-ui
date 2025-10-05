@@ -115,7 +115,7 @@ body {
     cursor: pointer;
     float:inline-end;
     text-align: center;
-    background-image: url("back coin.png");
+    background-image: url("assets/back coin.png");
     background-size: 100%;
     background-repeat: no-repeat;
     padding: 15px;
